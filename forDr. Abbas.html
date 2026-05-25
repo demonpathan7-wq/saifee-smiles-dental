@@ -1,0 +1,1447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saifee Smiles Multispeciality Dental Clinic | Dr. Abbas Unwala | Mumbai</title>
+  <meta name="description" content="Best dental clinic in Mumbai. Dr. Abbas Unwala - Specialist Endodontist & Implantologist. Root Canal, Implants, Clear Aligners. Open 24 Hours. Call 098208 54665" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --primary: #1a3a6b;
+      --primary-dark: #0d2347;
+      --gold: #d4af37;
+      --gold-light: #f0d060;
+      --white: #ffffff;
+      --light: #f8fafc;
+      --gray: #6b7280;
+      --border: #e5e7eb;
+      --text: #1f2937;
+      --text-light: #6b7280;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      overflow-x: hidden;
+    }
+
+    /* ===== NAVBAR ===== */
+    .navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      background: var(--primary);
+      z-index: 1000;
+      padding: 0 24px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--white);
+      font-family: 'Playfair Display', serif;
+      font-size: 16px;
+      text-decoration: none;
+    }
+
+    .nav-logo span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 4px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: 6px;
+      transition: all 0.2s;
+      cursor: pointer;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: rgba(255,255,255,0.12);
+      color: var(--gold);
+    }
+
+    .nav-cta {
+      background: var(--gold);
+      color: var(--primary);
+      border: none;
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      margin-left: 8px;
+    }
+
+    .nav-cta:hover { background: var(--gold-light); transform: translateY(-1px); }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: white;
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    /* ===== SECTIONS BASE ===== */
+    section {
+      padding: 64px 24px;
+      scroll-margin-top: 60px;
+    }
+
+    .section-label {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .section-sub {
+      font-size: 14px;
+      color: var(--text-light);
+      margin-bottom: 32px;
+      max-width: 480px;
+    }
+
+    /* ===== HERO ===== */
+    #home {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 60%, #071628 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 100px 24px 64px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #home::before {
+      content: '';
+      position: absolute;
+      top: -100px; right: -100px;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(212,175,55,0.12) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    #home::after {
+      content: '';
+      position: absolute;
+      bottom: -80px; left: -80px;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(255,255,255,0.04) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero-content {
+      max-width: 640px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(212,175,55,0.15);
+      border: 1px solid rgba(212,175,55,0.4);
+      color: var(--gold);
+      padding: 6px 16px;
+      border-radius: 100px;
+      font-size: 12px;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .hero-badge::before { content: '★'; }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 40px;
+      color: var(--white);
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .hero-title span { color: var(--gold); }
+
+    .hero-subtitle {
+      font-size: 16px;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 6px;
+    }
+
+    .hero-address {
+      font-size: 13px;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 32px;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--primary);
+      border: none;
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+    .btn-outline-white {
+      background: transparent;
+      color: var(--white);
+      border: 1.5px solid rgba(255,255,255,0.4);
+      padding: 12px 24px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-outline-white:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: rgba(255,255,255,0.7);
+    }
+
+    /* ===== STATS BAR ===== */
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .stat-item {
+      padding: 20px;
+      text-align: center;
+      border-right: 1px solid var(--border);
+    }
+
+    .stat-item:last-child { border-right: none; }
+
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-light);
+      margin-top: 2px;
+    }
+
+    /* ===== SERVICES ===== */
+    #services { background: var(--light); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border-radius: 14px;
+      padding: 24px 20px;
+      border: 1px solid var(--border);
+      transition: all 0.25s;
+      cursor: default;
+    }
+
+    .service-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(26,58,107,0.1);
+    }
+
+    .service-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(26,58,107,0.08);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      font-size: 20px;
+    }
+
+    .service-card h3 {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .service-card p {
+      font-size: 13px;
+      color: var(--text-light);
+      line-height: 1.5;
+    }
+
+    /* ===== REVIEWS ===== */
+    #reviews { background: var(--white); }
+
+    .reviews-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .rating-summary {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .big-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      color: var(--primary);
+      line-height: 1;
+    }
+
+    .stars-row { color: var(--gold); font-size: 18px; letter-spacing: 2px; }
+
+    .total-reviews { font-size: 13px; color: var(--text-light); margin-top: 4px; }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .review-card {
+      background: var(--light);
+      border-radius: 12px;
+      padding: 18px;
+      border: 1px solid var(--border);
+      animation: fadeIn 0.4s ease;
+    }
+
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+    .review-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .reviewer-info { flex: 1; }
+    .reviewer-name { font-size: 14px; font-weight: 600; color: var(--text); }
+    .reviewer-treat { font-size: 12px; color: var(--text-light); }
+    .review-stars { color: var(--gold); font-size: 13px; margin-left: auto; }
+    .review-text { font-size: 13px; color: var(--text); line-height: 1.6; }
+    .review-date { font-size: 11px; color: var(--text-light); margin-top: 8px; display: flex; align-items: center; gap: 6px; }
+
+    .badge-new {
+      background: #dcfce7;
+      color: #16a34a;
+      font-size: 10px;
+      padding: 2px 8px;
+      border-radius: 100px;
+      font-weight: 500;
+    }
+
+    /* ===== WRITE REVIEW ===== */
+    .write-review-box {
+      background: var(--light);
+      border-radius: 16px;
+      padding: 28px;
+      border: 1px solid var(--border);
+    }
+
+    .write-review-box h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .form-group { margin-bottom: 14px; }
+
+    .form-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 14px;
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      transition: border-color 0.2s;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--primary);
+    }
+
+    .form-group textarea { resize: vertical; min-height: 90px; }
+
+    .star-picker {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .star-btn {
+      font-size: 28px;
+      cursor: pointer;
+      color: #d1d5db;
+      background: none;
+      border: none;
+      transition: color 0.1s, transform 0.1s;
+      padding: 0;
+      line-height: 1;
+    }
+
+    .star-btn.active { color: var(--gold); }
+    .star-btn:hover { transform: scale(1.2); }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--primary);
+      color: var(--white);
+      border: none;
+      padding: 13px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      font-family: 'DM Sans', sans-serif;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-submit:hover { background: var(--primary-dark); transform: translateY(-1px); }
+
+    .success-toast {
+      background: #dcfce7;
+      color: #15803d;
+      border: 1px solid #bbf7d0;
+      padding: 12px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      margin-top: 12px;
+      display: none;
+      text-align: center;
+    }
+
+    /* ===== BOOK ===== */
+    #book { background: var(--light); }
+
+    .book-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .book-info { padding: 8px 0; }
+    .book-info h3 { font-family: 'Playfair Display', serif; font-size: 22px; color: var(--primary); margin-bottom: 16px; }
+
+    .info-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      margin-bottom: 16px;
+    }
+
+    .info-icon {
+      width: 36px;
+      height: 36px;
+      background: rgba(26,58,107,0.08);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .info-item p { font-size: 13px; color: var(--text-light); line-height: 1.5; }
+    .info-item strong { display: block; font-size: 14px; color: var(--text); font-weight: 600; }
+
+    .appt-form {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 28px;
+      border: 1px solid var(--border);
+    }
+
+    .appt-form h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+
+    .whatsapp-btn {
+      width: 100%;
+      background: #25d366;
+      color: white;
+      border: none;
+      padding: 13px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      font-family: 'DM Sans', sans-serif;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: all 0.2s;
+    }
+
+    .whatsapp-btn:hover { background: #22c55e; }
+
+    /* ===== ADMIN ===== */
+    #admin { background: var(--white); }
+
+    .admin-wrapper {
+      background: var(--light);
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .admin-login-box {
+      padding: 40px;
+      max-width: 360px;
+      margin: 0 auto;
+    }
+
+    .admin-login-box h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .admin-login-box p {
+      font-size: 13px;
+      color: var(--text-light);
+      margin-bottom: 24px;
+    }
+
+    .admin-panel-inner { display: none; }
+
+    .admin-tabs {
+      display: flex;
+      border-bottom: 1px solid var(--border);
+      background: var(--white);
+    }
+
+    .admin-tab-btn {
+      padding: 14px 24px;
+      font-size: 13px;
+      font-weight: 500;
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text-light);
+      border: none;
+      background: none;
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s;
+    }
+
+    .admin-tab-btn.active {
+      color: var(--primary);
+      border-bottom-color: var(--primary);
+      font-weight: 600;
+    }
+
+    .admin-tab-btn:hover { color: var(--primary); }
+
+    .admin-content { padding: 24px; }
+
+    .admin-card {
+      background: var(--white);
+      border-radius: 10px;
+      padding: 16px;
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+
+    .admin-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .admin-card-name { font-size: 14px; font-weight: 600; color: var(--text); }
+
+    .badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 100px;
+    }
+
+    .badge-pending { background: #fef3c7; color: #92400e; }
+    .badge-approved { background: #dcfce7; color: #15803d; }
+    .badge-confirmed { background: #dbeafe; color: #1d4ed8; }
+    .badge-cancelled { background: #fee2e2; color: #991b1b; }
+
+    .admin-card-meta { font-size: 12px; color: var(--text-light); margin-bottom: 8px; }
+    .admin-card-text { font-size: 13px; color: var(--text); }
+
+    .admin-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .btn-approve {
+      background: #dcfce7;
+      color: #15803d;
+      border: none;
+      padding: 6px 16px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    .btn-reject {
+      background: #fee2e2;
+      color: #991b1b;
+      border: none;
+      padding: 6px 16px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    .btn-approve:hover { background: #bbf7d0; }
+    .btn-reject:hover { background: #fecaca; }
+
+    .empty-msg {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--text-light);
+      font-size: 14px;
+    }
+
+    .admin-err { color: #dc2626; font-size: 13px; margin-top: 8px; display: none; }
+
+    /* ===== CONTACT ===== */
+    #contact {
+      background: var(--primary);
+      padding: 48px 24px;
+    }
+
+    .contact-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .contact-inner .section-title { color: var(--white); }
+    .contact-inner .section-sub { color: rgba(255,255,255,0.6); }
+
+    .contact-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 20px;
+    }
+
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      background: rgba(212,175,55,0.15);
+      border: 1px solid rgba(212,175,55,0.3);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .contact-item strong { display: block; color: var(--white); font-size: 14px; margin-bottom: 2px; }
+    .contact-item span { color: rgba(255,255,255,0.65); font-size: 13px; }
+
+    .contact-btns { display: flex; flex-direction: column; gap: 10px; }
+
+    .btn-whatsapp {
+      background: #25d366;
+      color: white;
+      border: none;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+      font-family: 'DM Sans', sans-serif;
+      transition: all 0.2s;
+    }
+
+    .btn-whatsapp:hover { background: #22c55e; }
+
+    .btn-call {
+      background: rgba(255,255,255,0.1);
+      color: white;
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      width: 100%;
+      font-family: 'DM Sans', sans-serif;
+      transition: all 0.2s;
+    }
+
+    .btn-call:hover { background: rgba(255,255,255,0.18); }
+
+    /* ===== FLOATING WHATSAPP ===== */
+    .float-wa {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 52px;
+      height: 52px;
+      background: #25d366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      cursor: pointer;
+      z-index: 999;
+      box-shadow: 0 4px 16px rgba(37,211,102,0.4);
+      text-decoration: none;
+      transition: transform 0.2s;
+    }
+
+    .float-wa:hover { transform: scale(1.1); }
+
+    /* ===== MOBILE ===== */
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 60px; left: 0; right: 0;
+        background: var(--primary-dark);
+        padding: 16px 24px;
+        gap: 4px;
+      }
+      .nav-links.open a { padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
+      .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .hero-title { font-size: 28px; }
+      .stats-bar { grid-template-columns: repeat(2, 1fr); }
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .book-grid { grid-template-columns: 1fr; }
+      .contact-inner { grid-template-columns: 1fr; }
+      section { padding: 48px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a onclick="scrollToSection('home')" class="nav-logo" style="cursor:pointer">🦷 <span>Saifee</span> Smiles</a>
+  <div class="nav-links" id="navLinks">
+    <a onclick="scrollToSection('home'); closeMenu()">Home</a>
+    <a onclick="scrollToSection('services'); closeMenu()">Services</a>
+    <a onclick="scrollToSection('reviews'); closeMenu()">Reviews</a>
+    <a onclick="scrollToSection('book'); closeMenu()">Book</a>
+    <a onclick="scrollToSection('admin'); closeMenu()">Admin</a>
+    <a onclick="scrollToSection('contact'); closeMenu()">Contact</a>
+  </div>
+  <button class="nav-cta" onclick="scrollToSection('book')">Book Now</button>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-content">
+    <div class="hero-badge">4.9 Rating · 283+ Reviews · Open 24 Hours</div>
+    <h1 class="hero-title">
+      Dr. Abbas Unwala's<br>
+      <span>Saifee Smiles</span><br>
+      Dental Clinic
+    </h1>
+    <p class="hero-subtitle">Specialist Endodontist & Implantologist · Mumbai</p>
+    <p class="hero-address">📍 5C, Shamji Morarji Building, Mazgaon, Mumbai 400010</p>
+    <div class="hero-btns">
+      <button class="btn-gold" onclick="scrollToSection('book')">📅 Book Appointment</button>
+      <button class="btn-outline-white" onclick="window.open('tel:+919820854665')">📞 098208 54665</button>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-item"><div class="stat-num">25+</div><div class="stat-label">Years Experience</div></div>
+  <div class="stat-item"><div class="stat-num">4.9★</div><div class="stat-label">Google Rating</div></div>
+  <div class="stat-item"><div class="stat-num">1000+</div><div class="stat-label">Happy Patients</div></div>
+  <div class="stat-item"><div class="stat-num">24/7</div><div class="stat-label">Always Open</div></div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-label">What We Offer</div>
+  <h2 class="section-title">Our Services</h2>
+  <p class="section-sub">Expert dental care solutions for every patient in Mumbai</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">😁</div>
+      <h3>Clear Aligners</h3>
+      <p>Invisible teeth straightening for a perfect smile without braces</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔄</div>
+      <h3>Full Mouth Rehabilitation</h3>
+      <p>Complete smile makeover and full restoration treatment</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🦷</div>
+      <h3>Dental Implants</h3>
+      <p>Permanent solution for missing teeth — looks and feels natural</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📐</div>
+      <h3>Orthodontic Treatment</h3>
+      <p>Fix crooked teeth and bite issues for children and adults</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">❤️</div>
+      <h3>Root Canal Treatment</h3>
+      <p>Pain-free RCT with advanced techniques by specialist endodontist</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">✨</div>
+      <h3>Tooth Restorations</h3>
+      <p>Natural-looking tooth-coloured fillings for decayed teeth</p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="reviews-header">
+    <div>
+      <div class="section-label">Patient Stories</div>
+      <h2 class="section-title">What Our Patients Say</h2>
+    </div>
+    <div class="rating-summary">
+      <div class="big-num" id="avgRating">4.9</div>
+      <div>
+        <div class="stars-row">★★★★★</div>
+        <div class="total-reviews" id="totalReviews">283 reviews</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="reviews-grid" id="reviewsGrid">
+    <div class="review-card">
+      <div class="review-top">
+        <div class="avatar">R</div>
+        <div class="reviewer-info">
+          <div class="reviewer-name">Rizwan Khan</div>
+          <div class="reviewer-treat">Root Canal</div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+      </div>
+      <div class="review-text">"Fantastic experience! Dr. Abbas and his team were amazing. My root canal was seamless and I had no problems at all afterwards."</div>
+      <div class="review-date">Karnataka · 2 months ago</div>
+    </div>
+    <div class="review-card">
+      <div class="review-top">
+        <div class="avatar">A</div>
+        <div class="reviewer-info">
+          <div class="reviewer-name">Anjali Sharma</div>
+          <div class="reviewer-treat">Clear Aligners</div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+      </div>
+      <div class="review-text">"Friendly, polite, and knowledgeable dentist. He listens carefully and explains everything before suggesting the best solution."</div>
+      <div class="review-date">Delhi · 1 month ago</div>
+    </div>
+    <div class="review-card">
+      <div class="review-top">
+        <div class="avatar">S</div>
+        <div class="reviewer-info">
+          <div class="reviewer-name">Suresh Patil</div>
+          <div class="reviewer-treat">Dental Implants</div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+      </div>
+      <div class="review-text">"Best dental clinic in Mumbai! Professional team, stunning results, on-time delivery. Very clean and hygienic environment."</div>
+      <div class="review-date">Mumbai · 3 weeks ago</div>
+    </div>
+    <div class="review-card">
+      <div class="review-top">
+        <div class="avatar">R</div>
+        <div class="reviewer-info">
+          <div class="reviewer-name">Rajesh Kaiswal</div>
+          <div class="reviewer-treat">Full Mouth Rehab</div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+      </div>
+      <div class="review-text">"Excellent attention to detail and premium quality finishing. Dr. Abbas explained every step clearly. Highly recommend to everyone!"</div>
+      <div class="review-date">Thane · 1 week ago</div>
+    </div>
+  </div>
+
+  <!-- Write Review -->
+  <div class="write-review-box">
+    <h3>✍️ Write Your Review</h3>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Your Name *</label>
+        <input type="text" id="revName" placeholder="Enter your full name" />
+      </div>
+      <div class="form-group">
+        <label>Treatment Received</label>
+        <select id="revTreatment">
+          <option value="">Select treatment</option>
+          <option>Root Canal Treatment</option>
+          <option>Dental Implants</option>
+          <option>Clear Aligners</option>
+          <option>Orthodontic Treatment</option>
+          <option>Full Mouth Rehabilitation</option>
+          <option>Tooth Restoration</option>
+          <option>General Checkup</option>
+          <option>Other</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Your Rating *</label>
+      <div class="star-picker" id="starPicker">
+        <button class="star-btn" onclick="setRating(1)">★</button>
+        <button class="star-btn" onclick="setRating(2)">★</button>
+        <button class="star-btn" onclick="setRating(3)">★</button>
+        <button class="star-btn" onclick="setRating(4)">★</button>
+        <button class="star-btn" onclick="setRating(5)">★</button>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Your Review *</label>
+      <textarea id="revText" placeholder="Share your experience with Dr. Abbas..."></textarea>
+    </div>
+    <button class="btn-submit" onclick="submitReview()">Submit Review</button>
+    <div class="success-toast" id="revSuccess">✅ Thank you! Your review has been submitted and is pending approval.</div>
+  </div>
+</section>
+
+<!-- BOOK APPOINTMENT -->
+<section id="book">
+  <div class="section-label">Get In Touch</div>
+  <h2 class="section-title">Book an Appointment</h2>
+  <p class="section-sub">Fill the form below and we'll confirm via WhatsApp within 30 minutes</p>
+
+  <div class="book-grid">
+    <div class="book-info">
+      <h3>Why Choose Us?</h3>
+      <div class="info-item">
+        <div class="info-icon">⭐</div>
+        <div><strong>4.9 Google Rating</strong><p>Trusted by 1000+ patients across Mumbai and India</p></div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">🕐</div>
+        <div><strong>Open 24 Hours</strong><p>Dental emergencies? We're available any time of day</p></div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">👨‍⚕️</div>
+        <div><strong>Specialist Doctor</strong><p>Dr. Abbas — Endodontist & Implantologist with 25+ years</p></div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">💉</div>
+        <div><strong>Pain-Free Treatment</strong><p>Advanced techniques for completely painless procedures</p></div>
+      </div>
+    </div>
+
+    <div class="appt-form">
+      <h3>Book Appointment</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" id="apptName" placeholder="Your name" />
+        </div>
+        <div class="form-group">
+          <label>Phone Number *</label>
+          <input type="tel" id="apptPhone" placeholder="+91 XXXXX XXXXX" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Service Needed *</label>
+          <select id="apptService">
+            <option value="">Select service</option>
+            <option>Root Canal Treatment</option>
+            <option>Dental Implants</option>
+            <option>Clear Aligners</option>
+            <option>Orthodontic Treatment</option>
+            <option>Full Mouth Rehabilitation</option>
+            <option>Tooth Restoration</option>
+            <option>General Checkup</option>
+            <option>Emergency Dental Care</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Preferred Date *</label>
+          <input type="date" id="apptDate" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Message (Optional)</label>
+        <textarea id="apptMsg" placeholder="Any specific concerns or questions..."></textarea>
+      </div>
+      <button class="btn-submit" onclick="submitAppt()">📅 Book Appointment</button>
+      <button class="whatsapp-btn" onclick="openWhatsApp()">💬 Book via WhatsApp Instead</button>
+      <div class="success-toast" id="apptSuccess">✅ Appointment requested! We'll WhatsApp you within 30 mins to confirm.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ADMIN PANEL -->
+<section id="admin">
+  <div class="section-label">Management</div>
+  <h2 class="section-title">Admin Panel</h2>
+  <p class="section-sub">Manage reviews and appointments</p>
+
+  <div class="admin-wrapper">
+    <!-- Login -->
+    <div class="admin-login-box" id="adminLogin">
+      <h3>🔐 Admin Login</h3>
+      <p>Enter your admin password to manage reviews and appointments</p>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="adminPwd" placeholder="Enter admin password" onkeydown="if(event.key==='Enter') adminLogin()" />
+      </div>
+      <button class="btn-submit" onclick="adminLogin()">Login to Admin</button>
+      <div class="admin-err" id="adminErr">❌ Wrong password. Try again.</div>
+    </div>
+
+    <!-- Panel -->
+    <div class="admin-panel-inner" id="adminPanel">
+      <div class="admin-tabs">
+        <button class="admin-tab-btn active" onclick="switchTab('pending', this)">⏳ Pending Reviews</button>
+        <button class="admin-tab-btn" onclick="switchTab('approved', this)">✅ Approved Reviews</button>
+        <button class="admin-tab-btn" onclick="switchTab('appointments', this)">📅 Appointments</button>
+        <button class="admin-tab-btn" style="margin-left:auto; color:#dc2626" onclick="adminLogout()">Logout</button>
+      </div>
+      <div class="admin-content">
+        <div id="tab-pending"></div>
+        <div id="tab-approved" style="display:none"></div>
+        <div id="tab-appointments" style="display:none"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="padding:48px 24px">
+  <div class="contact-inner">
+    <div>
+      <div class="section-label" style="color:rgba(212,175,55,0.8)">Find Us</div>
+      <h2 class="section-title">Contact Us</h2>
+      <p class="section-sub">We're always here for your dental needs</p>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div><strong>Address</strong><span>5C, Shamji Morarji Building, Champsi Bhimji Rd, Mazgaon, Mumbai 400010</span></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div><strong>Phone</strong><span>098208 54665</span></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📧</div>
+        <div><strong>Email</strong><span>demonpathan7@gmail.com</span></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🕐</div>
+        <div><strong>Hours</strong><span>Open 24 Hours · 7 Days a Week</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="contact-btns" style="margin-top:60px">
+        <button class="btn-whatsapp" onclick="openWhatsApp()">💬 Chat on WhatsApp</button>
+        <button class="btn-call" onclick="window.location.href='tel:+919820854665'">📞 Call Now: 098208 54665</button>
+        <button class="btn-call" onclick="window.open('https://instagram.com/its_that_dentist')">📸 Follow on Instagram</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<div style="background:#071628; color:rgba(255,255,255,0.5); text-align:center; padding:16px; font-size:12px">
+  © 2025 Saifee Smiles Multispeciality Dental Clinic · Dr. Abbas Unwala · Mumbai
+</div>
+
+<!-- Floating WhatsApp -->
+<div class="float-wa" onclick="window.open('https://wa.me/919820854665','_blank')" title="Chat on WhatsApp">💬</div>
+
+<script>
+  // ===== DATA STORE =====
+  let selectedRating = 0;
+  let nextId = 100;
+
+  let pendingReviews = [];
+  let approvedReviews = [
+    { id: 1, name: 'Rizwan Khan', rating: 5, treatment: 'Root Canal', text: 'Fantastic! Dr. Abbas and team were amazing.', date: '2025-03-15' },
+    { id: 2, name: 'Anjali Sharma', rating: 5, treatment: 'Clear Aligners', text: 'Friendly, polite, and knowledgeable dentist.', date: '2025-04-01' },
+    { id: 3, name: 'Suresh Patil', rating: 5, treatment: 'Dental Implants', text: 'Best dental clinic in Mumbai!', date: '2025-04-20' },
+    { id: 4, name: 'Rajesh Kaiswal', rating: 5, treatment: 'Full Mouth Rehab', text: 'Excellent attention to detail and premium quality.', date: '2025-05-01' }
+  ];
+  let appointments = [];
+
+  // ===== NAV =====
+  function scrollToSection(id) {
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  }
+
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+
+  function closeMenu() {
+    document.getElementById('navLinks').classList.remove('open');
+  }
+
+  // Active nav link on scroll
+  window.addEventListener('scroll', () => {
+    const sections = ['home','services','reviews','book','admin','contact'];
+    let current = 'home';
+    sections.forEach(id => {
+      const el = document.getElementById(id);
+      if (el && window.scrollY >= el.offsetTop - 80) current = id;
+    });
+    document.querySelectorAll('.nav-links a').forEach((a, i) => {
+      a.classList.toggle('active', sections[i] === current);
+    });
+  });
+
+  // ===== STAR RATING =====
+  function setRating(r) {
+    selectedRating = r;
+    document.querySelectorAll('#starPicker .star-btn').forEach((btn, i) => {
+      btn.classList.toggle('active', i < r);
+    });
+  }
+
+  // ===== SUBMIT REVIEW =====
+  function submitReview() {
+    const name = document.getElementById('revName').value.trim();
+    const treatment = document.getElementById('revTreatment').value;
+    const text = document.getElementById('revText').value.trim();
+    if (!name || !text || selectedRating === 0) {
+      alert('Please fill in your name, rating (click stars), and review text.');
+      return;
+    }
+    pendingReviews.push({
+      id: nextId++,
+      name, rating: selectedRating, treatment, text,
+      date: new Date().toLocaleDateString('en-IN')
+    });
+    document.getElementById('revName').value = '';
+    document.getElementById('revTreatment').value = '';
+    document.getElementById('revText').value = '';
+    setRating(0);
+    const toast = document.getElementById('revSuccess');
+    toast.style.display = 'block';
+    setTimeout(() => toast.style.display = 'none', 4000);
+    renderAdminPending();
+  }
+
+  // ===== SUBMIT APPOINTMENT =====
+  function submitAppt() {
+    const name = document.getElementById('apptName').value.trim();
+    const phone = document.getElementById('apptPhone').value.trim();
+    const service = document.getElementById('apptService').value;
+    const date = document.getElementById('apptDate').value;
+    if (!name || !phone || !service || !date) {
+      alert('Please fill in Name, Phone, Service, and Date.');
+      return;
+    }
+    appointments.push({ id: nextId++, name, phone, service, date, status: 'Pending', created: new Date().toLocaleDateString('en-IN') });
+    ['apptName','apptPhone','apptMsg'].forEach(id => document.getElementById(id).value = '');
+    document.getElementById('apptService').value = '';
+    document.getElementById('apptDate').value = '';
+    const toast = document.getElementById('apptSuccess');
+    toast.style.display = 'block';
+    setTimeout(() => toast.style.display = 'none', 5000);
+    renderAdminAppts();
+  }
+
+  function openWhatsApp() {
+    window.open('https://wa.me/919820854665?text=Hi%20Dr.%20Abbas%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Saifee%20Smiles%20Dental%20Clinic.', '_blank');
+  }
+
+  // ===== ADMIN =====
+  function adminLogin() {
+    const pwd = document.getElementById('adminPwd').value;
+    if (pwd === 'admin123') {
+      document.getElementById('adminLogin').style.display = 'none';
+      document.getElementById('adminPanel').style.display = 'block';
+      renderAdminPending();
+      renderAdminApproved();
+      renderAdminAppts();
+    } else {
+      document.getElementById('adminErr').style.display = 'block';
+    }
+  }
+
+  function adminLogout() {
+    document.getElementById('adminLogin').style.display = 'block';
+    document.getElementById('adminPanel').style.display = 'none';
+    document.getElementById('adminPwd').value = '';
+    document.getElementById('adminErr').style.display = 'none';
+  }
+
+  function switchTab(tab, btn) {
+    document.querySelectorAll('.admin-tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    ['pending','approved','appointments'].forEach(t => {
+      document.getElementById('tab-' + t).style.display = t === tab ? 'block' : 'none';
+    });
+  }
+
+  function renderAdminPending() {
+    const el = document.getElementById('tab-pending');
+    if (!el) return;
+    if (!pendingReviews.length) {
+      el.innerHTML = '<div class="empty-msg">✅ No pending reviews. All clear!</div>';
+      return;
+    }
+    el.innerHTML = pendingReviews.map(r => `
+      <div class="admin-card" id="pc-${r.id}">
+        <div class="admin-card-top">
+          <span class="admin-card-name">${r.name}</span>
+          <span class="badge badge-pending">Pending</span>
+        </div>
+        <div class="admin-card-meta">${r.treatment || 'General'} · ${'★'.repeat(r.rating)} · ${r.date}</div>
+        <div class="admin-card-text">"${r.text}"</div>
+        <div class="admin-actions">
+          <button class="btn-approve" onclick="approveReview(${r.id})">✅ Approve</button>
+          <button class="btn-reject" onclick="rejectReview(${r.id})">❌ Reject</button>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function approveReview(id) {
+    const idx = pendingReviews.findIndex(r => r.id === id);
+    if (idx === -1) return;
+    const rev = pendingReviews.splice(idx, 1)[0];
+    approvedReviews.unshift(rev);
+    addReviewToPage(rev);
+    updateRatingDisplay();
+    renderAdminPending();
+    renderAdminApproved();
+  }
+
+  function rejectReview(id) {
+    pendingReviews = pendingReviews.filter(r => r.id !== id);
+    renderAdminPending();
+  }
+
+  function deleteApprovedReview(id) {
+    approvedReviews = approvedReviews.filter(r => r.id !== id);
+    const el = document.getElementById('live-rev-' + id);
+    if (el) el.remove();
+    updateRatingDisplay();
+    renderAdminApproved();
+  }
+
+  function addReviewToPage(rev) {
+    const grid = document.getElementById('reviewsGrid');
+    const card = document.createElement('div');
+    card.className = 'review-card';
+    card.id = 'live-rev-' + rev.id;
+    card.innerHTML = `
+      <div class="review-top">
+        <div class="avatar">${rev.name[0].toUpperCase()}</div>
+        <div class="reviewer-info">
+          <div class="reviewer-name">${rev.name}</div>
+          <div class="reviewer-treat">${rev.treatment || 'General'}</div>
+        </div>
+        <div class="review-stars">${'★'.repeat(rev.rating)}</div>
+      </div>
+      <div class="review-text">"${rev.text}"</div>
+      <div class="review-date">Just now <span class="badge-new">New</span></div>
+    `;
+    grid.prepend(card);
+  }
+
+  function updateRatingDisplay() {
+    if (!approvedReviews.length) return;
+    const avg = (approvedReviews.reduce((s, r) => s + r.rating, 0) / approvedReviews.length).toFixed(1);
+    document.getElementById('avgRating').textContent = avg;
+    document.getElementById('totalReviews').textContent = (283 + approvedReviews.length - 4) + ' reviews';
+  }
+
+  function renderAdminApproved() {
+    const el = document.getElementById('tab-approved');
+    if (!el) return;
+    if (!approvedReviews.length) {
+      el.innerHTML = '<div class="empty-msg">No approved reviews yet.</div>';
+      return;
+    }
+    el.innerHTML = approvedReviews.map(r => `
+      <div class="admin-card">
+        <div class="admin-card-top">
+          <span class="admin-card-name">${r.name}</span>
+          <span class="badge badge-approved">Approved</span>
+        </div>
+        <div class="admin-card-meta">${r.treatment || 'General'} · ${'★'.repeat(r.rating)} · ${r.date}</div>
+        <div class="admin-card-text">"${r.text}"</div>
+        <div class="admin-actions">
+          <button class="btn-reject" onclick="deleteApprovedReview(${r.id})">🗑️ Delete</button>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function renderAdminAppts() {
+    const el = document.getElementById('tab-appointments');
+    if (!el) return;
+    if (!appointments.length) {
+      el.innerHTML = '<div class="empty-msg">📅 No appointments submitted yet.</div>';
+      return;
+    }
+    el.innerHTML = appointments.map(a => `
+      <div class="admin-card" id="appt-${a.id}">
+        <div class="admin-card-top">
+          <span class="admin-card-name">${a.name}</span>
+          <span class="badge badge-${a.status === 'Confirmed' ? 'confirmed' : a.status === 'Cancelled' ? 'cancelled' : 'pending'}">${a.status}</span>
+        </div>
+        <div class="admin-card-meta">📞 ${a.phone} · 🦷 ${a.service} · 📅 ${a.date} · Submitted: ${a.created}</div>
+        <div class="admin-actions">
+          ${a.status === 'Pending' ? `
+            <button class="btn-approve" onclick="updateAppt(${a.id},'Confirmed')">✅ Confirm</button>
+            <button class="btn-reject" onclick="updateAppt(${a.id},'Cancelled')">❌ Cancel</button>
+          ` : `<span style="font-size:13px; color:var(--text-light)">Status: ${a.status}</span>`}
+          <button onclick="window.open('https://wa.me/91${a.phone.replace(/\D/g,'')}?text=Hello%20${a.name}%2C%20your%20appointment%20is%20confirmed.')" style="background:#dcfce7; color:#15803d; border:none; padding:6px 14px; border-radius:6px; font-size:12px; font-weight:600; cursor:pointer; margin-left:auto">💬 WhatsApp</button>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  function updateAppt(id, status) {
+    const a = appointments.find(a => a.id === id);
+    if (a) a.status = status;
+    renderAdminAppts();
+  }
+</script>
+</body>
+</html>
